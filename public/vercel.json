@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/publish-listing.js": {
+      "maxDuration": 30
+    }
+  }
+}
